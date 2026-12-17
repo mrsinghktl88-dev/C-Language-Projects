@@ -18,15 +18,15 @@ puts("Enter Any Nine Digits Or Characters");
            printf("* ");
             pass[4] = getch();
              printf("* ");
-           pass[5] = getch();
-          printf("* ");
-         pass[6] = getch();
-        printf("* ");
-       pass[7] = getch();
-      printf("* ");
-     pass[8] = getch();
-    printf("*\n");
-
+            pass[5] = getch();
+           printf("* ");
+          pass[6] = getch();
+         printf("* ");
+        pass[7] = getch();
+       printf("* ");
+      pass[8] = getch();
+     printf("*\n");
+     
     printf("Password Accepted !!\n");
     
     printf("Press Y To Show Password And N To Exit \n");
@@ -70,3 +70,4 @@ else
     
     return 0;
 }
+    
